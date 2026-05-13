@@ -1,0 +1,31 @@
+metric,current_period,previous_period,absolute,pct_change
+3. COMMODITYWISE TRAFFIC :,,,,
+3.1   KDS :,,,,
+(a) POL (Product),222,254,-32,-12.60
+(b)LPG,0,0,0,-
+(c) Other Liquid  ( Including Veg. Oil),379,981,-602,-61.37
+(d) Fertiliser +  FRM,656,299,357,119.40
+(e) Coking Coal,178,1301,-1123,-86.32
+(f) Other  Coal / Coke,2214,967,1247,128.96
+(g) Timber,10,5,5,100.00
+(h) Pulses / Peas,652,494,158,31.98
+(i)  Fly Ash,1202,1196,6,0.50
+(j)  Limestone,43,258,-215,-83.33
+(k) Iron & Steel,80,189,-109,-57.67
+(m) Rice & Wheat,0,304,-304,-100.00
+(n)Other Cargo*,526,872,-346,-39.68
+KDS (Total)*,14440,14229,211,1.48
+3.2   HDC :,,,,
+(a) POL (Crude & Product),3435,3464,-29,-0.84
+(b) LPG,4531,4688,-157,-3.35
+(c) Other Liquid ( Including Veg. Oil ),4242,3933,309,7.86
+(d) Thermal Coal,0,0,0,-
+(e)  Iron Ore,1440,420,1020,242.86
+(f)  Manganese Ore,2173,1704,469,27.52
+(g) Coking Coal,7845,10321,-2476,-23.99
+(h) Other Coal / Coke,10186,7154,3032,42.38
+(i)Fly Ash,1510,1578,-68,-4.31
+(j) Limestone,2265,3313,-1048,-31.63
+(k) Iron & Steel,395,189,206,108.99
+(m) Other Cargo*,1946,1701,245,14.40
+HDC(Total)*,41632,40162,1470,3.66

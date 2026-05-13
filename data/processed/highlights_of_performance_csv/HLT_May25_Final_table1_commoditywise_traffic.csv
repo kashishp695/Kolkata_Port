@@ -1,0 +1,30 @@
+metric,current_period,previous_period,absolute,pct_change
+3. COMMODITYWISE TRAFFIC :,,,,
+3.1   KDS :,,,,
+POL (Product),48,57,-9,-15.79
+Other Liquid  ( Including Veg. Oil),58,91,-33,-36.26
+Fertiliser +  FRM,187,106,81,76.42
+Coking Coal,12,0,12,-
+Other  Coal / Coke,16,67,-51,-76.12
+Timber,6,0,6,-
+Pulses / Peas,151,108,43,39.81
+Fly Ash,237,245,-8,-3.27
+Limestone,0,73,-73,-100.00
+Iron & Steel,10,10,0,0.00
+Rice & Wheat,17,0,17,-
+Other Cargo*,127,135,-8,-5.93
+KDS (Total)*,3113,2435,678,27.84
+3.2   HDC :,,,,
+POL (Crude & Product),643,485,158,32.58
+LPG,888,907,-19,-2.09
+Other Liquid ( Including Veg. Oil ),1117,846,271,32.03
+Thermal Coal,471,0,471,-
+Iron Ore,26,216,-190,-87.96
+Manganese Ore,339,428,-89,-20.79
+Coking Coal,1578,1283,295,22.99
+Other Coal / Coke,1714,759,955,125.82
+Fly Ash,330,300,30,10.00
+Limestone,237,484,-247,-51.03
+Iron & Steel,29,0,29,-
+Other Cargo,286,364,-78,-21.43
+HDC(Total)*,8139,6386,1753,27.45

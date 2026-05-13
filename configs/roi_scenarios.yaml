@@ -1,0 +1,14 @@
+# % improvements are on BOTH crane & berth utilisation
+output_dir: outputs/roi
+
+economics:
+  revenue_per_teu: 10000        # ₹ per TEU
+  fuel_cost_per_kwh: 12         # ₹ per kWh of diesel genset
+  idle_power_kw: 150            # baseline idle load
+
+# Define as many scenarios as you like
+scenarios:
+  - name: util_plus_10
+    percent_improvement: 10
+  - name: util_plus_15
+    percent_improvement: 15

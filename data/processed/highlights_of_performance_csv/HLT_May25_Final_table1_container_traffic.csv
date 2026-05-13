@@ -1,0 +1,5 @@
+metric,current_period,previous_period,absolute,pct_change
+2. CONTAINER TRAFFIC:,,,,
+KDS (I) (in TEUs),124733,100555,24178,24.04
+HDC (I) (in TEUs),28304,16065,12239,76.18
+Total (I) (in TEUs),153037,116620,36417,31.23
